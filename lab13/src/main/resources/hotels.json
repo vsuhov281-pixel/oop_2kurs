@@ -1,0 +1,65 @@
+[
+  {
+    "id": 101,
+    "name": "Белые ночи",
+    "city": "Санкт-Петербург",
+    "address": "  улица  Садовая, дом 24, квартира 6  ",
+    "stars": 5,
+    "roomsCount": 150,
+    "rating": 4.9
+  },
+  {
+    "id": 102,
+    "name": "Приморье",
+    "city": "Владивосток",
+    "address": "ул Светланская, д 8, кв 12",
+    "stars": 4,
+    "roomsCount": 75,
+    "rating": 4.6
+  },
+  {
+    "id": 103,
+    "name": "Маяк",
+    "city": "Калининград",
+    "address": "ул. Морская, д. 2",
+    "stars": 3,
+    "roomsCount": 56,
+    "rating": 4.4
+  },
+  {
+    "id": 104,
+    "name": "Берег",
+    "city": "Тверь",
+    "address": "улица Советская дом 19",
+    "stars": 1,
+    "roomsCount": 12,
+    "rating": 3.7
+  },
+  {
+    "id": 105,
+    "name": "Рассвет",
+    "city": "Томск",
+    "address": "УЛИЦА Полевая, д 30",
+    "stars": 0,
+    "roomsCount": 14,
+    "rating": 3.9
+  },
+  {
+    "id": 106,
+    "name": "Облака",
+    "city": "Уфа",
+    "address": "улица Ленина, дом 56",
+    "stars": 4,
+    "roomsCount": 0,
+    "rating": 4.1
+  },
+  {
+    "id": 107,
+    "name": "Речной",
+    "city": "Самара",
+    "address": null,
+    "stars": 2,
+    "roomsCount": 30,
+    "rating": 4
+  }
+]
